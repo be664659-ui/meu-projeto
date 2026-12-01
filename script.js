@@ -155,7 +155,7 @@ elementosAnimados.forEach((elemento) => {
 const frases = [
     "Desenvolvedor Web",
     "Estudante de Programação",
-    "Apaixonado por Basquete"
+    
 ];
 
 const textoDigitando = document.getElementById("texto-digitando");
